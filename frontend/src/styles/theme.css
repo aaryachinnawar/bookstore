@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap');
+
+:root {
+  --paper: #f4ede0;
+  --paper-soft: #fbf7ef;
+  --ink: #1f2328;
+  --ink-muted: #4f585f;
+  --forest: #1f5f4a;
+  --forest-dark: #174736;
+  --rose: #e8b8a7;
+  --rose-soft: #f6dfd6;
+  --danger: #9f2c2c;
+  --line: rgba(31, 35, 40, 0.16);
+  --card-shadow: 0 20px 50px rgba(22, 24, 26, 0.18);
+  --radius-lg: 20px;
+  --radius-md: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 15% 10%, rgba(232, 184, 167, 0.45), transparent 40%),
+    radial-gradient(circle at 90% 85%, rgba(31, 95, 74, 0.22), transparent 42%),
+    linear-gradient(150deg, #f8f2e7 0%, #f2e8d8 55%, #ece2d2 100%);
+}
+
+a {
+  color: var(--forest);
+}
+
+a:hover {
+  color: var(--forest-dark);
+}
